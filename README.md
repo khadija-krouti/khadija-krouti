@@ -15,10 +15,5 @@ IA (LLM & RN) | Fullstack JS | Cybersécurité
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-F95302?style=for-the-badge&logo=laravel&logoColor=white)
 
-## Projets récents
-- [projet IA](lien_du_projet) – Classification d’images avec Python  
-- [Chatbot SeekFormation](lien_du_projet) – Chatbot intelligent pour formations continues
 
-## Contact
-- LinkedIn : https://www.linkedin.com/in/khadija-krouti-13a921372/
 
